@@ -1,0 +1,38 @@
+{
+  "w": 960,
+  "h": 540,
+  "boxes": [
+    { "id": "data", "x": 97.5, "y": 212.5, "w": 248.2, "h": 115.0, "shape": "roundRect", "rx": 14, "style": "node", "text": ["data &", "experiments"], "fontSize": 26 },
+    { "id": "theory", "x": 620.4, "y": 212.5, "w": 248.2, "h": 115.0, "shape": "roundRect", "rx": 14, "style": "node", "text": ["theory &", "models"], "fontSize": 26 },
+
+    { "id": "pa", "x": 416.6, "y": 18.1, "w": 126.8, "h": 37.1, "shape": "roundRect", "rx": 6, "style": "pred", "text": "a", "reveal": { "from": 1, "to": 1 } },
+    { "id": "pb", "x": 416.6, "y": 60.4, "w": 126.8, "h": 37.1, "shape": "roundRect", "rx": 6, "style": "pred", "text": "b", "reveal": { "from": 1, "to": 1 } },
+    { "id": "pc", "x": 416.6, "y": 102.6, "w": 126.8, "h": 37.1, "shape": "roundRect", "rx": 6, "style": "pred", "text": "c", "reveal": { "from": 1, "to": 1 } },
+    { "id": "pd", "x": 416.6, "y": 144.9, "w": 126.8, "h": 37.1, "shape": "roundRect", "rx": 6, "style": "pred", "text": "d", "reveal": { "from": 1, "to": 1 } },
+    { "x": 761.7, "y": 74.3, "w": 190, "h": 55.2, "style": "question", "lines": ["What would", "happen if…?"], "fontSize": 20, "reveal": { "from": 1, "to": 1 } },
+
+    { "id": "ma", "x": 416.6, "y": 340.5, "w": 126.8, "h": 37.1, "shape": "roundRect", "rx": 6, "style": "pred", "text": "a", "reveal": { "from": 2, "to": 2 } },
+    { "id": "mb", "x": 416.6, "y": 382.8, "w": 126.8, "h": 37.1, "shape": "roundRect", "rx": 6, "style": "pred", "text": "b", "reveal": { "from": 2, "to": 2 } },
+    { "id": "mc", "x": 416.6, "y": 425.1, "w": 126.8, "h": 37.1, "shape": "roundRect", "rx": 6, "style": "pred", "text": "c", "reveal": { "from": 2, "to": 2 } },
+    { "id": "md", "x": 416.6, "y": 467.3, "w": 126.8, "h": 37.1, "shape": "roundRect", "rx": 6, "style": "pred", "text": "d", "reveal": { "from": 2, "to": 2 } },
+    { "x": 570, "y": 397.4, "w": 340, "h": 46.2, "style": "question", "text": "Which model best explains…?", "fontSize": 20, "reveal": { "from": 2, "to": 2 } }
+  ],
+  "connectors": [
+    { "from": [221.6, 327.5], "to": [744.5, 327.5], "d": "M 221.6 327.5 V 357.5 H 744.5 V 327.5", "style": "flow", "hideAt": 1 },
+    { "from": [744.5, 212.5], "to": [221.6, 212.5], "d": "M 744.5 212.5 V 182.5 H 221.6 V 212.5", "style": "flow", "hideAt": 1 },
+    { "from": [221.6, 327.5], "to": [744.5, 327.5], "d": "M 221.6 327.5 V 357.5 H 744.5 V 327.5", "style": "flow", "revealAt": 3 },
+    { "from": [744.5, 212.5], "to": [221.6, 212.5], "d": "M 744.5 212.5 V 182.5 H 221.6 V 212.5", "style": "flow", "revealAt": 3 },
+
+    { "from": [744.5, 212.5], "to": [543.4, 36.7], "d": "M 744.5 212.5 V 36.7 H 543.4", "style": "flow", "reveal": { "from": 1, "to": 1 } },
+    { "from": [744.5, 212.5], "to": [543.4, 79.0], "d": "M 744.5 212.5 V 79 H 543.4", "style": "flow", "reveal": { "from": 1, "to": 1 } },
+    { "from": [744.5, 212.5], "to": [543.4, 121.2], "d": "M 744.5 212.5 V 121.2 H 543.4", "style": "flow", "reveal": { "from": 1, "to": 1 } },
+    { "from": [744.5, 212.5], "to": [543.4, 163.5], "d": "M 744.5 212.5 V 163.5 H 543.4", "style": "flow", "reveal": { "from": 1, "to": 1 } },
+    { "from": [416.6, 79.0], "to": [221.6, 212.5], "d": "M 416.6 79 H 221.6 V 212.5", "style": "flow", "reveal": { "from": 1, "to": 1 } },
+
+    { "from": [221.6, 327.5], "to": [416.6, 359.1], "d": "M 221.6 327.5 V 359.1 H 416.6", "style": "flow", "reveal": { "from": 2, "to": 2 } },
+    { "from": [221.6, 327.5], "to": [416.6, 401.4], "d": "M 221.6 327.5 V 401.4 H 416.6", "style": "flow", "reveal": { "from": 2, "to": 2 } },
+    { "from": [221.6, 327.5], "to": [416.6, 443.7], "d": "M 221.6 327.5 V 443.7 H 416.6", "style": "flow", "reveal": { "from": 2, "to": 2 } },
+    { "from": [221.6, 327.5], "to": [416.6, 485.9], "d": "M 221.6 327.5 V 485.9 H 416.6", "style": "flow", "reveal": { "from": 2, "to": 2 } },
+    { "from": [543.4, 359.1], "to": [744.5, 327.5], "d": "M 543.4 359.1 H 744.5 V 327.5", "style": "flow", "reveal": { "from": 2, "to": 2 } }
+  ]
+}

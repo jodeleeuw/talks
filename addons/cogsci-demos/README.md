@@ -136,3 +136,14 @@ wavy curve. `degree`, `samples` (how many fresh samples to fit and overlay),
 `ridge` (L2 penalty), `showPoints`, `showFit`, `equation`. Controls add New
 sample, Overlay samples, and Error by degree (training vs new-data error
 averaged over 30 samples).
+
+## `<ThreeLevels>`
+
+One computational problem (add two numbers) laid out as the three questions
+of a computational account: what problem is solved, what process solves it,
+and what it is made of. The process row switches between column addition,
+counting on, and a binary adder (XOR for each bit, majority for the carry),
+each with Step / Run / Reset and a step count; all three get the same answer
+in different numbers of steps. The bottom row picks stuff each algorithm could
+run on and changes nothing above it. Props: `a`, `b` (0 to `max`, default
+63), `algorithm` (`column`, `counting`, `binary`).
